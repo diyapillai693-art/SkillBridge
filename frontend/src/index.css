@@ -1,0 +1,60 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --cream: #F7F8F3;
+  --sage-dark: #244438;
+  --sage: #86A995;
+  --gold: #D6AD75;
+  --text: #34443B;
+
+  --white: #FFFFFF;
+  --muted: #78847B;
+  --border: rgba(36, 68, 56, 0.12);
+  --shadow: 0 10px 30px rgba(36, 68, 56, 0.07);
+
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: var(--text);
+  background: var(--cream);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--cream);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: var(--text);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(134, 169, 149, 0.3);
+  color: var(--sage-dark);
+}

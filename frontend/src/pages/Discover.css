@@ -1,0 +1,272 @@
+
+.discover-page {
+  min-height: 100vh;
+  padding: 40px 6%;
+  background: #F7F8F3;
+  color: #34443B;
+}
+
+.discover-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  color: #244438;
+  font-weight: 600;
+  margin-bottom: 28px;
+}
+
+.discover-header > span {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #86A995;
+  font-weight: 700;
+}
+
+.discover-header h1 {
+  font-size: 30px;
+  color: #244438;
+  margin: 9px 0;
+}
+
+.discover-header p {
+  color: #78847B;
+  font-size: 13px;
+}
+
+.discover-search-card {
+  background: white;
+  padding: 22px;
+  margin: 30px 0;
+  border: 1px solid rgba(36,68,56,.10);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(36,68,56,.05);
+}
+
+.discover-search-card form {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 12px;
+}
+
+.discover-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #FAFBF8;
+  border: 1px solid rgba(36,68,56,.13);
+  border-radius: 9px;
+  padding: 0 13px;
+  color: #86A995;
+}
+
+.discover-input input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 13px 0;
+  font-size: 12px;
+  color: #34443B;
+}
+
+.discover-search-btn,
+.student-connect-btn {
+  border: none;
+  background: #244438;
+  color: white;
+  border-radius: 9px;
+  padding: 12px 20px;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.clear-filter {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  border: none;
+  background: transparent;
+  color: #78847B;
+  font-size: 11px;
+  margin-top: 15px;
+}
+
+.discover-results-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.discover-results-heading h2 {
+  font-size: 18px;
+  color: #244438;
+}
+
+.discover-results-heading p {
+  font-size: 12px;
+  color: #78847B;
+  margin-top: 5px;
+}
+
+.discover-results-heading > span {
+  background: rgba(134,169,149,.18);
+  color: #244438;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.students-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.student-card {
+  background: white;
+  border: 1px solid rgba(36,68,56,.10);
+  border-radius: 15px;
+  padding: 22px;
+  box-shadow: 0 10px 25px rgba(36,68,56,.05);
+}
+
+.student-card-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.student-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
+  background: #E8F0E9;
+  color: #244438;
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.student-card-top h3 {
+  font-size: 14px;
+  color: #244438;
+}
+
+.student-card-top span {
+  font-size: 11px;
+  color: #78847B;
+}
+
+.student-college {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #78847B;
+  font-size: 11px;
+  margin-bottom: 15px;
+}
+
+.student-bio {
+  font-size: 12px;
+  line-height: 1.7;
+  color: #68766D;
+  min-height: 40px;
+  margin-bottom: 18px;
+}
+
+.student-skills {
+  border-top: 1px solid rgba(36,68,56,.09);
+  padding-top: 14px;
+  margin-top: 12px;
+}
+
+.student-skills h4 {
+  font-size: 11px;
+  color: #244438;
+  margin-bottom: 10px;
+}
+
+.student-skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.student-skill-list span {
+  background: rgba(134,169,149,.17);
+  color: #244438;
+  border-radius: 20px;
+  padding: 6px 10px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.wanted-skills .student-skill-list span {
+  background: rgba(214,173,117,.20);
+  color: #79562F;
+}
+
+.student-skill-list small {
+  font-size: 10px;
+  color: #78847B;
+}
+
+.student-connect-btn {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.discover-empty {
+  background: white;
+  border: 1px solid rgba(36,68,56,.10);
+  border-radius: 15px;
+  padding: 55px 20px;
+  text-align: center;
+  color: #78847B;
+  font-size: 13px;
+}
+
+.discover-empty-icon {
+  color: #86A995;
+  margin-bottom: 15px;
+}
+
+.discover-empty h3 {
+  color: #244438;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 1000px) {
+  .students-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .discover-page {
+    padding: 25px 5%;
+  }
+
+  .discover-search-card form {
+    grid-template-columns: 1fr;
+  }
+
+  .students-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .discover-results-heading {
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
