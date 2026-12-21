@@ -22,15 +22,40 @@ Students often possess valuable skills but lack an easy way to find peers who ca
 
 ## Application Screenshots
 ### 1. Login Page
-![SkillBridge Login](docs/screenshots/Login_Page.PNG) 
+![SkillBridge Login](docs/screenshots/LoginPage.png) 
 
 ### 2. Create Account Page
-![SkillBridge CreateAccount](docs/screenshots/Create_Acc_page.PNG)
+![SkillBridge CreateAccount](docs/screenshots/createACC.png)
 
-### 3. Forget Password Page
-![SkillBridge CreateAccount](docs/screenshots/forgot_password_page.PNG)
+### 3. Forget Password Page1
+![SkillBridge CreateAccount](docs/screenshots/forgotPass1.png)
 
+### 4. Forget Password Page2
+![SkillBridge CreateAccount](docs/screenshots/forgotPass2.png)
 
+### 5. Forget Password Page3
+![SkillBridge CreateAccount](docs/screenshots/ForgotPass3.png)
+
+### 6. Dashboard
+![SkillBridge CreateAccount](docs/screenshots/dashboard.png)
+
+### 7. Dashboard
+![SkillBridge CreateAccount](docs/screenshots/dashboard2.png)
+
+### 8. My Profile Page1
+![SkillBridge CreateAccount](docs/screenshots/myProfile1.png)
+
+### 9. My Profile Page2
+![SkillBridge CreateAccount](docs/screenshots/myProfile2.png)
+
+### 10. Discover Students Page
+![SkillBridge CreateAccount](docs/screenshots/discoverPage.png)
+
+### 11. MY Matches Page
+![SkillBridge CreateAccount](docs/screenshots/mymatches.png)
+
+### 12. My Request Page
+![SkillBridge CreateAccount](docs/screenshots/myRequests.png)
 
 
 ## Technology Stack
