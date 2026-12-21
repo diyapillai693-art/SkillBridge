@@ -20,6 +20,19 @@ Students often possess valuable skills but lack an easy way to find peers who ca
 - **Dashboard:** View profile information, skills, connections, request statistics, and recent activity.
 - **Protected Routes:** Restrict access to authenticated student pages.
 
+## Application Screenshots
+### 1. Login Page
+![SkillBridge Login](docs/screenshots/Login_Page.PNG) 
+
+### 2. Create Account Page
+![SkillBridge CreateAccount](docs/screenshots/Create_Acc_page.PNG)
+
+### 3. Forget Password Page
+![SkillBridge CreateAccount](docs/screenshots/forgot_password_page.PNG)
+
+
+
+
 ## Technology Stack
 
 | Layer | Technologies |
@@ -206,15 +219,7 @@ The application has been manually tested for:
 
 AI-assisted development was used as a support mechanism during project development.
 
-The following section should document actual Code0 activities performed during development.
 
-| Development Activity | How Code0 Helped | Independent Verification | Outcome |
-|---|---|---|---|
-| Activity 1 | To be documented | To be documented | To be documented |
-| Activity 2 | To be documented | To be documented | To be documented |
-| Activity 3 | To be documented | To be documented | To be documented |
-
-Only include activities that were genuinely performed using the Code0 extension.
 
 ## Project Repository
 
